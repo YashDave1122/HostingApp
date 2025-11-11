@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "735673581098",
+    "project_id": "social-media-6afa9",
+    "storage_bucket": "social-media-6afa9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735673581098:android:c4049a7aa829fea1388d53",
+        "android_client_info": {
+          "package_name": "com.example.pre_dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDx8paAIviSSKoyo-MTI7G1mbCcV8WNgGs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
