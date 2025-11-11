@@ -67,3 +67,20 @@ Networking: Dio
 Media: Flutter Sound / Camera / Video Player
 
 Animations: Implicit / Explicit Animations
+
+⚙️ How to Run
+
+Clone the repository
+
+git clone https://github.com/YashDave1122/HotspotHostApp.git
+cd HotspotHostApp
+
+
+Install dependencies
+
+flutter pub get
+
+
+Run the app
+
+flutter run
