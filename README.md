@@ -1,16 +1,69 @@
-# pre_dashboard
+Hotspot Host Onboarding Questionnaire App
 
-A new Flutter project.
+A Flutter application built as part of the Flutter Internship Assignment for 8Club, designed to help evaluate and onboard potential hotspot hosts through an engaging and functional questionnaire flow.
 
-## Getting Started
+🚀 Features Implemented
+1. Experience Type Selection Screen
 
-This project is a starting point for a Flutter application.
+Fetches experience data from API:
+https://staging.chamberofsecrets.8club.co/v1/experiences?active=true
 
-A few resources to get you started if this is your first Flutter project:
+Displays experiences with image backgrounds.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Grayscale effect for unselected cards.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Multiple selection support.
+
+Multi-line text field (max 250 chars).
+
+Maintains selected experience IDs and text state.
+
+Logs selected data on “Next” button click and navigates to the next screen.
+
+2. Onboarding Question Screen
+
+Multi-line text field (max 600 chars).
+
+Audio recording with:
+
+Live waveform visualization
+
+Cancel while recording
+
+Delete recorded audio
+
+Video recording with:
+
+Option to delete video
+
+Hides recording buttons once audio/video is recorded.
+
+Dynamic layout adjusts responsively (keyboard-aware).
+
+💡 Brownie Points / Enhancements
+
+State management using Riverpod (or BLoC / Provider).
+
+API integration handled with Dio.
+
+Smooth animations:
+
+Card slide-up on selection.
+
+Clean, modular folder structure:
+
+
+
+🛠 Tech Stack
+
+Flutter: 3.x
+
+Dart: 3.x
+
+State Management: Riverpod / Provider / BLoC
+
+Networking: Dio
+
+Media: Flutter Sound / Camera / Video Player
+
+Animations: Implicit / Explicit Animations
